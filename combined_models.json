@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-10T08:37:13.783Z",
+  "lastUpdate": "2026-12-11T02:05:19.061Z",
   "officialModels": [
     {
       "name": "AuraFlow v0.1",
@@ -505,6 +505,20 @@
       "hiresFixScale": 24,
       "note": "[HiDream-I1 [full]](https://huggingface.co/HiDream-ai/HiDream-I1-Full) is a state-of-the-art open-source image generation model known for its exceptional prompt adherence across a wide range of styles, including photorealistic, cartoon, and artistic. It is MIT-licensed and commercially friendly. The model is trained at multiple resolutions using a Flow Matching objective; trailing samplers yield the best results, with 30–50 sampling steps recommended.",
       "huggingFaceLink": "HiDream-ai/HiDream-I1-Full"
+    },
+    {
+      "name": "Ideogram 4.6 [dev]",
+      "file": "ideogram_4.6_dev_f16.ckpt",
+      "prefix": "",
+      "version": "ideogram4_6",
+      "defaultScale": 16,
+      "textEncoder": "qwen_3_vl_8b_instruct_q8p.ckpt",
+      "autoencoder": "flux_2_vae_f16.ckpt",
+      "modifier": "kontext",
+      "hiresFixScale": 32,
+      "note": "[Ideogram 4.6 [dev]](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) is a 9.3 billion parameter model for precise image editing and text-to-image generation. Put the image to edit on the canvas and add more reference images in the moodboard, the prompt refers to them as image 1, image 2 and so on. Use 12 sampling steps with Text Guidance 1. It is released under the Ideogram 4.6 Non-Commercial license.",
+      "copyright": "© 2026 Ideogram",
+      "huggingFaceLink": "ideogram-ai/Ideogram-4.6-dev"
     },
     {
       "name": "Instruct Pix2Pix",
